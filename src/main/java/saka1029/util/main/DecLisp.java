@@ -78,8 +78,10 @@ public class DecLisp {
                 terminal.writer().print(COLOR_END);
                 terminal.flush();
             });
+            SimpleDecListParser parser = new SimpleDecListParser();
+            parser.setEscapeChars(new char[]{});
             LineReader reader = LineReaderBuilder.builder()
-                .parser(new SimpleDecListParser())
+                .parser(parser)
                 // .completer(completer)
                 .terminal(terminal)
                 .variable(LineReader.EDIT_AND_EXECUTE_COMMAND, "vi")    // 有効でない
