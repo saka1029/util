@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "DecLisp",
+            "request": "launch",
+            "mainClass": "saka1029.util.main.DecLisp",
+            "projectName": "util"
+        },
+        {
+            "type": "java",
             "name": "ClipFile",
             "request": "launch",
             "mainClass": "saka1029.util.main.ClipFile",
