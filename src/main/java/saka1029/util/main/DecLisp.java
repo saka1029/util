@@ -79,6 +79,7 @@ public class DecLisp {
                 terminal.flush();
             });
             SimpleDecListParser parser = new SimpleDecListParser();
+            // デフォルトパーサがバックスラッシュを削除しないようにする。
             parser.setEscapeChars(new char[]{});
             LineReader reader = LineReaderBuilder.builder()
                 .parser(parser)
@@ -91,7 +92,6 @@ public class DecLisp {
                 .variable(LineReader.HISTORY_FILE_SIZE, 2000)
                 .variable(LineReader.SECONDARY_PROMPT_PATTERN, "    ")
                 .build();
-
 
             while (true) {
                 try {
