@@ -6,10 +6,10 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.nio.file.Paths;
 
-import saka1029.csp.FukumenParser;
-import saka1029.csp.Problem;
-import saka1029.csp.Solver;
-import saka1029.csp.JavaCompilerInMemory.CompileError;
+import saka1029.declisp.csp.FukumenParser;
+import saka1029.declisp.csp.Problem;
+import saka1029.declisp.csp.Solver;
+import saka1029.declisp.csp.JavaCompilerInMemory.CompileError;
 
 public class Fukumen {
 
