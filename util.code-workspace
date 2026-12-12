@@ -6,5 +6,9 @@
         {
             "path": "../declisp"
         }
-    ]
+    ],
+    "settings": {
+        "java.debug.settings.onBuildFailureProceed": true,
+        "java.configuration.updateBuildConfiguration": "disabled"
+    }
 }
