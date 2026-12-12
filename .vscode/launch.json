@@ -9,7 +9,7 @@
             "name": "DecLisp",
             "request": "launch",
             "mainClass": "saka1029.util.main.DecLisp",
-            "projectName": "util"
+            "projectName": "saka1029.util-util"
         },
         {
             "type": "java",
